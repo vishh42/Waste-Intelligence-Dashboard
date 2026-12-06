@@ -106,7 +106,7 @@ Waste management is not only about collecting and disposing of waste; it is also
 **Waste Intelligence Dashboard demonstrates how Big Data, Machine Learning, and interactive analytics can work together to turn raw urban data into meaningful insights.**
 
 ---
-Link : file:///Users/apple/Downloads/Waste%20Intelligence%20Dashboard.html
+Link : https://vishh42.github.io/Waste-Intelligence-Dashboard/
 
 ⭐ **If you find this project interesting, consider giving the repository a star!**
 
